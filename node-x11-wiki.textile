@@ -3,3 +3,5 @@
 Core requests "documentation":https://github.com/sidorares/node-x11/wiki/CoreRequests
 
 "Introduction to X11 protocol":https://github.com/sidorares/node-x11/wiki/X11
+
+"Mapping Xlib functions to requests":http://tronche.com/gui/x/xlib/appendix/a.html
