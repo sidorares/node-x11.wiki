@@ -11,3 +11,4 @@
     QueryExtension(callback(extDescription))
     ListExtensions(callback(stringArray))
     QueryPointer(winId)
+    PutImage(format, drawable, gc, width, height, dstX, dstY, leftPad, depth, dataBuffer)
