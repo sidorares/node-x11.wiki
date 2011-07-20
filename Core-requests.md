@@ -1,4 +1,3 @@
-
     CreateWindow(winId, parentId, x, y, width, height, borderWidth, visual, class, createWindowAdditionalValues)
     MapWindow(winId)
     UnmapWindow(winId)
@@ -11,3 +10,4 @@
     PolyText8
     QueryExtension(callback(extDescription))
     ListExtensions(callback(stringArray))
+    QueryPointer(winId)
