@@ -1,0 +1,12 @@
+## Ideas for /examples
+
+- pdf viewer using pdf.js http://groups.google.com/group/mozilla.dev.pdf-js/browse_thread/thread/31274ce84495c3bc#
+- vnc & rdp viewers ( https://github.com/substack/node-rfb & 
+https://github.com/substack/node-rdesktop )
+- xmpp/icq client
+- pure js video player using XvMC/XvBA extensions
+- pure JS webgl water demo ( http://madebyevan.com/webgl-water/ )
+- html canvas compatibility api ( nodejs angry birds?) (https://github.com/learnboost/ 
+node-canvas or https://github.com/ajaxorg/node-o3-canvas ) or create server-side using gl+render+composite 
+- keyboard typing heatmap demo http://www.patrick-wied.at/projects/heatmap-keyboard/?auto=0
+
