@@ -9,4 +9,6 @@ https://github.com/substack/node-rdesktop )
 - html canvas compatibility api ( nodejs angry birds?) (https://github.com/learnboost/ 
 node-canvas or https://github.com/ajaxorg/node-o3-canvas ) or create server-side using gl+render+composite 
 - keyboard typing heatmap demo http://www.patrick-wied.at/projects/heatmap-keyboard/?auto=0
+- vnc server ( xvnc source: http://codesearch.google.com/#6EfHfn50pmM/trunk/unix/xserver/hw/vnc/vncHooks.cc )
+- 'iPad as touchpad' - ( https://github.com/AndrewSwerlick/node-remote https://github.com/jordansissel/fingerpoken )
 
