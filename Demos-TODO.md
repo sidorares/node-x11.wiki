@@ -1,6 +1,6 @@
 ## Ideas for /examples
 
-- pdf viewer using pdf.js http://groups.google.com/group/mozilla.dev.pdf-js/browse_thread/thread/31274ce84495c3bc#
+- pdf viewer using pdf.js http://groups.google.com/group/mozilla.dev.pdf-js/browse_thread/thread/31274ce84495c3bc# ( also see https://github.com/LearnBoost/node-canvas/issues/100 )
 - vnc & rdp viewers ( https://github.com/substack/node-rfb & 
 https://github.com/substack/node-rdesktop )
 - xmpp/icq client
