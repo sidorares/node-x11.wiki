@@ -1,7 +1,7 @@
 ## Ideas for /examples
 
 - window manager:
-    mython-xlib examples - http://incise.org/whimsy.html https://github.com/mackstann/tinywm 
+    python-xlib examples - http://incise.org/whimsy.html https://github.com/mackstann/tinywm 
 - pdf viewer using pdf.js http://groups.google.com/group/mozilla.dev.pdf-js/browse_thread/thread/31274ce84495c3bc# ( also see https://github.com/LearnBoost/node-canvas/issues/100 )
 - vnc & rdp viewers ( https://github.com/substack/node-rfb & 
 https://github.com/substack/node-rdesktop )
