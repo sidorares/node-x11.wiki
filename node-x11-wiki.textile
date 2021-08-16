@@ -1,6 +1,6 @@
 "Roadmap":https://github.com/sidorares/node-x11/wiki/Roadmap
 
-Core requests "documentation":https://github.com/sidorares/node-x11/wiki/CoreRequests
+Core requests "documentation":https://github.com/sidorares/node-x11/wiki/Core-requests
 
 "Introduction to X11 protocol":https://github.com/sidorares/node-x11/wiki/X11
 
